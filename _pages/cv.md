@@ -18,13 +18,13 @@ CGPA: **8.054/10**
 **Thesis:** *Integrating Geophysical Analysis and Machine Learning for Landslide Spatial Probability Mapping in the Garhwal Himalaya, India*  
 Supervisor: Prof. Pallavi Chattopadhyay
 
-**Relevant coursework:** Computer Architecture and Microprocessors (CSN-221); Computer Architecture for AI (DA-408); Discrete Mathematics (MAC-102); Fundamentals of Electronics (ECN-102); Graph Theory (MA-416).
+**Relevant coursework:** Computer Architecture and Microprocessors (CSN-221); Computer Architecture for AI (DA-408); Computer Programming (ESN-103); Fundamentals of Electronics (ECN-102); Electromagnetic Theory (PHN-008); Field Theory (ESN-221); Mathematics-I (MAN-001); Graph Theory (MA-416); Discrete Mathematics (MAC-102).
 
 ## Research experience
 
 | Period | Role and focus | Institution |
 | --- | --- | --- |
-| August 2026–present | Project Associate · NPU simulation and GPU microarchitecture | IIT Bhubaneswar |
+| August 2026–present | Project Associate · NPU and 3D NoC characterization | IIT Bhubaneswar |
 | June 2025–May 2026 | M.Tech. dissertation · Geospatial ML and geophysical landslide analysis | IIT Roorkee |
 | May–August 2025 | Research Intern · Cache bandwidth management | IIT Delhi |
 | September 2024–April 2025 | Research Intern · Federated learning and microarchitectural analysis | IIT Bhubaneswar |
@@ -34,7 +34,7 @@ Supervisor: Prof. Pallavi Chattopadhyay
 
 ## Projects
 
-- **ANN accelerator on FPGA** — Individual project, September–October 2025. SystemVerilog inference, UART, and Basys 3 hardware verification.
+- **ANN accelerator on FPGA** — Individual project, September–October 2025. Verilog inference, UART, and Basys 3 hardware verification.
 - **AsyncTiny** — Individual project, October 2023–January 2024. C++11 asynchronous runtime for embedded platforms.
 - **Transformers** — Team project, March–May 2023. Robot design, electronics, and partial control software; ended before full assembly.
 - **MazeRush** — Team project, January–February 2023. Unity/C# 2D maze/action game.
@@ -47,9 +47,9 @@ Supervisor: Prof. Pallavi Chattopadhyay
 
 **Programming:** C, modern C++, Python, Verilog/SystemVerilog, SQL, C#.  
 **Libraries:** C++ STL, Boost, LibTorch, XGBoost, Optuna, and scientific Python libraries.  
-**Architecture and profiling:** gem5, ONNXim, GPGPU-Sim, ChampSim, AMD uProf, Intel Pin.  
+**Architecture and profiling:** gem5, ONNXim, GPGPU-Sim, ChampSim, zsim, AMD uProf, Intel Pin.  
 **Hardware:** Xilinx Vivado, Basys 3 FPGA, Arduino, ESP32.  
-**Development:** Linux, Docker, Git, Unity.
+**Development:** Docker, Git, Unity.
 
 ## Achievements
 

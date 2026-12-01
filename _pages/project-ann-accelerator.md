@@ -8,7 +8,7 @@ author_profile: true
 **Individual project · September–October 2025**  
 Computer Architecture for AI (DA-408), IIT Roorkee
 
-I independently designed and verified a configurable neural-network accelerator for MNIST digit classification on a **Basys 3 / Xilinx Artix-7 FPGA**, using SystemVerilog and Xilinx Vivado.
+I independently designed and verified a configurable neural-network accelerator for MNIST digit classification on a **Basys 3 / Xilinx Artix-7 FPGA**, using Verilog and Xilinx Vivado.
 
 ## Architecture
 

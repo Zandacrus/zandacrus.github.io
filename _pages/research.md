@@ -7,15 +7,15 @@ author_profile: true
 
 My research spans architectural simulation, cache and memory systems, workload analysis, and machine learning. The experiences below are listed in reverse chronological order.
 
-## Architecture simulation and GPU microarchitecture
+## NPU and 3D NoC characterization
 
 **Project Associate · IIT Bhubaneswar**  
 School of Electrical and Computer Sciences · August 2026–present  
-Supervisor: Dr. Debiprasanna Sahoo
+Supervisor: Prof. Debiprasanna Sahoo
 
 I am characterizing NPUs to study memory-access patterns, interconnect contention, and scheduling behavior in a 3D-stacked, chiplet-based SoC. The SoC is modeled by integrating a 3D NoC interconnect into the ONNXim simulator.
 
-*Tools and areas: ONNXim, 3D NoC, NPU characterization, chiplet-based SoC, interconnects, GPU microarchitecture.*
+*Tools and areas: ONNXim, 3D NoC, NPU characterization, chiplet-based SoC, interconnects.*
 
 ## Geospatial machine learning and landslide analysis
 
@@ -41,7 +41,7 @@ My dissertation combined regional landslide susceptibility mapping in Tehri Garh
 
 **Research Intern · IIT Delhi**  
 Department of Computer Science and Engineering · May–August 2025  
-Supervisor: Dr. Preeti Ranjan Panda
+Supervisor: Prof. Preeti Ranjan Panda
 
 I implemented shared last-level cache bandwidth-management policies by modifying gem5 source code and evaluated their behavior in a configuration with **six CPU cores and four accelerators**. I used SPEC workloads and microbenchmarks to study IPC, cache miss rate, latency, and related metrics.
 
@@ -53,7 +53,7 @@ This work also involved debugging segmentation faults and simulation failures to
 
 **Research Intern · IIT Bhubaneswar · Remote**  
 School of Electrical and Computer Sciences · September 2024–April 2025  
-Supervisor: Dr. Debiprasanna Sahoo
+Supervisor: Prof. Debiprasanna Sahoo
 
 I developed an approximately **5,000-line asynchronous federated-learning framework in C++**, using Boost and LibTorch. Its plug-in architecture supported concurrent clients, on-demand model integration, and lazy loading of large datasets. I implemented staleness-aware FedAsync aggregation so the server could incorporate client updates without waiting for slower participants.
 
@@ -65,7 +65,7 @@ I evaluated scalability with **150 parallel clients across three deep-learning m
 
 **Research Intern · IIT Bhubaneswar · Remote**  
 School of Electrical and Computer Sciences · March–July 2024  
-Supervisor: Dr. Debiprasanna Sahoo
+Supervisor: Prof. Debiprasanna Sahoo
 
 I ran GPGPU-Sim experiments on **seven deep-learning workloads** and generated **more than 200 GB of execution traces** with Intel Pin for analysis in ChampSim. I also containerized simulation environments with Docker to simplify setup and reduce configuration problems.
 

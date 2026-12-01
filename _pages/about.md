@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Project Associate at IIT Bhubaneswar**, working with Dr. Debiprasanna Sahoo on computer architecture and simulation. My interests center on **cache and memory systems, on-chip interconnects, CPU/GPU microarchitecture, and architectures for machine learning**.
+I am a **Project Associate at IIT Bhubaneswar**, working with Prof. Debiprasanna Sahoo on computer architecture and simulation. My interests center on **cache and memory systems, on-chip interconnects, CPU/GPU microarchitecture, and architectures for machine learning**.
 
 I enjoy working across the hardware–software boundary: designing RTL in SystemVerilog, building and modifying architectural simulators, and developing systems software in modern C++. My current work characterizes NPUs in a 3D-stacked, chiplet-based SoC, built by integrating a 3D network-on-chip into the ONNXim simulator, to study memory access patterns, interconnect contention, and scheduling.
 

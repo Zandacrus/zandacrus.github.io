@@ -11,9 +11,9 @@ A selection of hardware and software projects, from processor RTL and FPGA infer
 
 **September–October 2025 · Individual project · IIT Roorkee**
 
-A configurable SystemVerilog neural network for MNIST digit classification, implemented and verified on a Basys 3 FPGA. The design reuses eight logical MAC units, receives image bytes over UART, and returns the predicted digit. It met 100 MHz timing constraints and classified 19 of 20 project test images correctly.
+A configurable Verilog neural network for MNIST digit classification, implemented and verified on a Basys 3 FPGA. The design reuses eight logical MAC units, receives image bytes over UART, and returns the predicted digit. It met 100 MHz timing constraints and classified 19 of 20 project test images correctly.
 
-*SystemVerilog · Vivado · Basys 3 · UART*  
+*Verilog · Vivado · Basys 3 · UART*  
 [Project details →](/projects/ann-accelerator/)
 
 ## AsyncTiny
